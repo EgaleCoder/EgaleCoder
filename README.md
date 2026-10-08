@@ -1,42 +1,20 @@
 <div align="center">
-  <img src="./Images/Hero_Banner.gif" alt="Header Animation" width="100%" style="max-width: 900px;"/>
+<img src="./Images/Hero_Banner.gif" width="100%" alt="EgaleCoder animated cyberpunk banner" />
     <h1 style="color: #00FF41; font-family: 'Courier New', monospace; font-size: 24px; text-shadow: 0 0 10px #00FF41; margin: 8px 0;">
           ﹞EGALE 🦇 CODER﹝
     </h1>
 </div>
-<div align="center">
-  <table style="border-collapse: collapse; margin: 20px auto; background: linear-gradient(135deg, #0D1117, #1a1a2e); border-radius: 20px; overflow: hidden; box-shadow: 0 0 40px rgba(0, 255, 65, 0.3);">
-    <tr>
-      <td>
-      <h1 style="color: #00FF41; font-family: 'Courier New', monospace; font-size: 17px; text-shadow: 0 0 10px #00FF41; margin: 8px 0;">
-          ◢◣◥◤◢◣ Full Stack Developer ◢◣◥◤◢◣
-    </h1>
- <h3 style="color: #1E90FF; font-family: 'Courier New', monospace; font-size: 16px; text-shadow: 0 0 8px #1E90FF; margin: 8px 0;">
-  ◥◤◢◣◥◤ MERN Stack Development & API Design ◥◤◢◣◥◤
-</h3>
 
-<h3 style="color: #ADFF2F; font-family: 'Courier New', monospace; font-size: 16px; text-shadow: 0 0 8px #ADFF2F; margin: 8px 0;">
-  ◢◣◥◤◢◣ Cloud Deployment & CI/CD Workflows ◢◣◥◤◢◣
-</h3>
+```text
+                                       ┌─────────────────────────────────────────────────────┐
+                                       │  SYSTEM       : EGALE CODER                         │
+                                       │  ROLE         : FULL-STACK AI DEVELOPER             │
+                                       │  SPECIALTY    : BACKEND + AI + AUTOMATION           │
+                                       │  MINDSET      : BUILD. TEST. IMPROVE. REPEAT.       │
+                                       │  MISSION      : TURN IDEAS INTO WORKING SOFTWARE    │
+                                       └─────────────────────────────────────────────────────┘
+```
 
-<h3 style="color: #FF4500; font-family: 'Courier New', monospace; font-size: 16px; text-shadow: 0 0 8px #FF4500; margin: 8px 0;">
-  ◢◣◥◤◢◣ RESTful & Secure API Development ◢◣◥◤◢◣
-</h3>
-
-  <h3 style="color: #FF69B4; font-family: 'Courier New', monospace; font-size: 16px; text-shadow: 0 0 8px #FF69B4; margin: 8px 0;">
-    ◢◣◥◤◢◣ AI-Powered Development & Automation ◢◣◥◤◢◣
-  </h3>
-
-<h3 style="color: #7FFF00; font-family: 'Courier New', monospace; font-size: 14px; text-shadow: 0 0 8px #7FFF00; margin: 8px 0;">
-  ◢◣◥◤◢◣ DevOps & Cloud Automation (Azure / AWS) ◢◣◥◤◢◣
-</h3>
-      </td>
-      <td style="padding: 10px; vertical-align: middle; background: radial-gradient(circle, rgba(0, 255, 65, 0.1), transparent);">
-        <img src="./Images/Cyclone.gif" alt="Tech Animation" width="270" style="border-radius: 20px; box-shadow: 0 0 30px rgba(0, 255, 65, 0.5), inset 0 0 30px rgba(0, 255, 65, 0.1); border: 2px solid #00FF41;"/>
-      </td>
-    </tr>
-  </table>
-</div>
 
 <!-- Snake Animation - TOP ONLY -->
 <div align="center">
@@ -51,21 +29,26 @@
   <img src="https://img.shields.io/badge/STATUS-CODING-brightgreen?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Status"/>
 </div>
 <div align="center">
-<h3>✍️ Random Dev Quote</h3>
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
-</div>
-
-## 📊 **GitHub Analytics - Data Visualization**
+  
+## 💬 Developer Inspiration
 
 <div align="center">
-  <img height="180em" src="[https://github-readme-stats.vercel.app/api?username=EgaleCoder&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=FF6EC7&icon_color=00D4AA&text_color=FFFFFF&count_private=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=EgaleCoder&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=FF6EC7&icon_color=00D4AA&text_color=FFFFFF&count_private=true&include_all_commits=true)"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EgaleCoder&layout=compact&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=FF6EC7&text_color=FFFFFF&langs_count=8"/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random developer quote" />
+
 </div>
 
-<!-- Modified Streak Stats with Custom Values -->
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=EgaleCoder&theme=synthwave-84&hide_border=true&stroke=FF6EC7&background=0D1117&ring=00D4AA&fire=FF6EC7&currStreakLabel=00D4AA&dates=FFFFFF&currStreakNum=FF6EC7&sideNums=FF6EC7&sideLabels=FFFFFF" alt="GitHub Streak"/>
-</p>
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=EgaleCoder&show_icons=true&theme=transparent&hide_border=true&title_color=00FF41&icon_color=00D4AA&text_color=FFFFFF&rank_icon=github" alt="GitHub statistics" />
+
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=EgaleCoder&layout=compact&theme=transparent&hide_border=true&title_color=00FF41&text_color=FFFFFF&langs_count=8" alt="Most used programming languages" />
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=EgaleCoder&theme=transparent&hide_border=true&ring=00FF41&fire=00D4AA&currStreakLabel=00FF41&sideLabels=FFFFFF&dates=AAAAAA" alt="GitHub contribution streak" />
+
+</div>
 
 
 ## 🛠️ **Tech Arsenal - Weapons of Creation**
@@ -156,7 +139,34 @@
 
 ---
 
+## 🤝 Let's Connect
+
+I'm interested in connecting with developers, collaborating on meaningful projects, and exploring opportunities in full-stack development, backend engineering, and AI.
+
+<div align="center">
+
+<a href="mailto:ironabhi728@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
+<a href="https://www.linkedin.com/in/abhinav-mishra-204bb028b">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://abhinavmishraportfolio.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Explore-00FF41?style=for-the-badge&logo=firefox&logoColor=black" alt="Portfolio" />
+</a>
+<a href="https://github.com/EgaleCoder">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=BUILD+SOMETHING+MEANINGFUL.;INNOVATE+WITH+AI.;WRITE+CLEAN+CODE.;KEEP+LEARNING.+KEEP+SHIPPING." alt="Developer closing message" />
+
 <!-- Winter Themed Sign Off -->
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=18&duration=4000&pause=2000&color=FFFFFF&center=true&vCenter=true&multiline=true&width=700&height=60&lines=Thanks+for+visiting+my+digital+workspace!;Let's+build+something+amazing+together!" alt="Sign Off"/>
+</div>
+
+*Code with purpose. Build with curiosity. Ship with confidence.*
+
 </div>
